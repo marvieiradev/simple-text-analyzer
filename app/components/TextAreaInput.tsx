@@ -1,6 +1,3 @@
-import { ArrowBigUp } from "lucide-react";
-import React from "react";
-
 export function TextAreaInput({
   value,
   onChange,
